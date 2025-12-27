@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alpha Bundles — YOUR DESIGN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project Alpha bundles — Premium, Standard, Basic.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="product product-dark">
+<header>
+  <h1>YOUR DESIGN LAB</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="labs.html">Labs</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="site-wrap">
+  <section class="hero-card" aria-label="Alpha hero">
+    <div>
+      <h1 class="headline">Project Alpha</h1>
+      <p class="lead">Choose a bundle that fits your product goals — premium, standard, or basic.</p>
+    </div>
+    <div>
+      <img src="assets/hero.jpg" alt="Project Alpha" class="hero-image">
+    </div>
+  </section>
+
+  <section>
+    <h2>Project Alpha — Bundles</h2>
+    <p>Choose the bundle that suits your needs.</p>
+    <div class="features">
+      <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/alpha-photo.svg" alt="Alpha Premium preview">
+        <div class="thumb-caption">Premium</div>
+      </div>
+      <strong>Premium</strong>
+      <div class="price">$3,000</div>
+      <p>Full product design and implementation — recommended for scale.</p>
+      <p><a class="btn cta buy" href="#" data-product="Project Alpha - Premium" data-price="3000" data-page="alpha">Buy</a></p>
+    </div>
+
+    <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/alpha-thumb.svg" alt="Alpha Standard preview">
+        <div class="thumb-caption">Standard</div>
+      </div>
+      <strong>Standard</strong>
+      <div class="price">$2,500</div>
+      <p>Core features delivered for most products.</p>
+      <p><a class="btn cta buy" href="#" data-product="Project Alpha - Standard" data-price="2500" data-page="alpha">Buy</a></p>
+    </div>
+
+    <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/alpha-thumb.svg" alt="Alpha Basic preview">
+        <div class="thumb-caption">Basic</div>
+      </div>
+      <strong>Basic</strong>
+      <div class="price">$1,500</div>
+      <p>Starter package for experiments and prototypes.</p>
+      <p><a class="btn cta buy" href="#" data-product="Project Alpha - Basic" data-price="1500" data-page="alpha">Buy</a></p>
+    </div>
+    </div>
+
+    <hr>
+    <p><strong>Contact</strong>: <span class="email">hassanmusanje703@icloud.com</span> • <strong>Phone</strong>: <strong>0701687072</strong></p>
+  </section>
+</div>
+
+<!-- Payment modal -->
+<div id="paymentModal" class="payment-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+    <button id="closePaymentBtn" aria-label="Close" class="btn ghost">Close</button>
+    <h3 id="payTitle">Confirm Purchase</h3>
+    <div class="meta">Product: <span id="payProduct"></span></div>
+    <div class="meta">Amount: <span id="payAmount"></span></div>
+
+    <label for="payerName">Your name</label>
+    <input id="payerName" type="text" placeholder="Full name" />
+
+    <label for="payerEmail">Email</label>
+    <input id="payerEmail" type="email" placeholder="you@example.com" />
+
+    <div class="meta">Payment method</div>
+    <p class="meta">Credit / Debit Card (processed securely via Stripe Checkout)</p>
+    <input type="hidden" id="paymentMethod" value="card">
+
+    <div class="actions">
+      <button id="payBtn" class="btn primary">Proceed to Payment</button>
+      <button id="payCancel" class="btn ghost">Cancel</button>
+    </div>
+    <div class="status" id="paymentStatus" aria-live="polite"></div>
+  </div>
+</div>
+
+<footer>
+  © 2025 YOUR DESIGN LAB | All Rights Reserved
+</footer>
+<script src="scripts/site.js"></script>
+</body>
+</html>

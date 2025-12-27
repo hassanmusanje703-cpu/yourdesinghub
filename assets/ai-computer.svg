@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#eef2ff" />
+      <stop offset="100%" stop-color="#e6eef8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="#f5f7fb" rx="12" />
+  <g transform="translate(80,60)">
+    <rect width="640" height="320" rx="14" fill="url(#g1)" stroke="#e1e8f4" />
+
+    <!-- monitor -->
+    <rect x="56" y="36" width="528" height="204" rx="8" fill="#ffffff" />
+    <rect x="76" y="56" width="488" height="164" rx="6" fill="#0b0b0b" opacity="0.88" />
+
+    <!-- AI chip illustration -->
+    <g transform="translate(220,96)">
+      <rect width="200" height="120" rx="12" fill="#0b0b0b" opacity="0.9" />
+      <rect x="16" y="16" width="168" height="88" rx="8" fill="#111827" />
+      <g fill="#f8fafc" transform="translate(36,28)">
+        <rect width="96" height="56" rx="6" fill="#111827" opacity="0.06" />
+        <rect x="8" y="8" width="80" height="40" rx="4" fill="#f8fafc" />
+        <text x="12" y="30" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#0b0b0b">AI</text>
+      </g>
+      <!-- chip edges -->
+      <g stroke="#cbd5e1" stroke-width="2">
+        <path d="M0 30h-18" />
+        <path d="M200 30h18" />
+        <path d="M0 90h-18" />
+        <path d="M200 90h18" />
+      </g>
+    </g>
+
+    <!-- base / keyboard -->
+    <rect x="120" y="260" width="400" height="28" rx="6" fill="#eef2ff" />
+    <text x="320" y="308" font-family="Poppins, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">AI workstation – neural compute preview</text>
+  </g>
+</svg>

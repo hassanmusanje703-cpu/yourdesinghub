@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="260" rx="12" fill="#f8f7f6" />
+  <rect x="20" y="30" width="360" height="180" rx="8" fill="#f0f6ff"/>
+  <rect x="20" y="30" width="360" height="180" rx="8" fill="url(#g)" opacity="0.28"/>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#e6eef8"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <text x="32" y="68" font-family="Poppins, sans-serif" font-weight="700" font-size="18" fill="#0b0b0b">Project Beta</text>
+  <text x="32" y="96" font-family="Poppins, sans-serif" font-size="13" fill="#374151">A visual preview for Project Beta</text>
+</svg>

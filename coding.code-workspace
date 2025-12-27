@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../New folder (2)"
+		},
+		{
+			"path": "../New folder (8)"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../coding(2)/HTML"
+		},
+		{
+			"path": "../coding(2)"
+		},
+		{
+			"path": "../index.html"
+		},
+		{
+			"path": "../javascript"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}

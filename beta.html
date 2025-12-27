@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beta Options — YOUR DESIGN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project Beta options — Free trial and paid plans.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="product product-dark">
+<header>
+  <h1>YOUR DESIGN LAB</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="labs.html">Labs</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="site-wrap">
+  <section class="hero-card" aria-label="Beta hero">
+    <div>
+      <h1 class="headline">Project Beta</h1>
+      <p class="lead">Try Beta free or pick a short plan to test product fit quickly.</p>
+    </div>
+    <div>
+      <img src="assets/hero.jpg" alt="Project Beta" class="hero-image">
+    </div>
+  </section>
+
+  <section>
+    <h2>Project Beta — Options</h2>
+    <p>Try Beta for free or choose a short-term plan.</p>
+    <div class="features">
+      <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/beta-photo.svg" alt="Beta Free Trial preview">
+        <div class="thumb-caption">Free Trial</div>
+      </div>
+        <strong>Free Trial</strong>
+        <div class="price">Free</div>
+        <p>Start a limited free trial. No charge.</p>
+        <p><a class="btn cta buy" href="#" data-product="Project Beta - Free Trial" data-price="0" data-page="beta" data-trial="true">Start Free Trial</a></p>
+      </div>
+
+      <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/beta-photo.svg" alt="Beta 2-Month preview">
+        <div class="thumb-caption">2 Month</div>
+      </div>
+        <strong>2 Month</strong>
+        <div class="price">$800 — 2 months</div>
+        <p>Full access for two months.</p>
+        <p><a class="btn cta buy" href="#" data-product="Project Beta - 2 Month" data-price="800" data-page="beta">Buy</a></p>
+      </div>
+
+      <div class="card">
+      <div class="thumb-wrap">
+        <img class="card-thumb" src="assets/beta-photo.svg" alt="Beta 1-Month preview">
+        <div class="thumb-caption">1 Month</div>
+      </div>
+        <strong>1 Month</strong>
+        <div class="price">$500 — 1 month</div>
+        <p>One-month access for shorter tests.</p>
+        <p><a class="btn cta buy" href="#" data-product="Project Beta - 1 Month" data-price="500" data-page="beta">Buy</a></p>
+      </div>
+    </div>
+
+    <hr>
+    <p><strong>Contact</strong>: <span class="email">hassanmusanje703@icloud.com</span> • <strong>Phone</strong>: <strong>0701687072</strong></p>
+  </section>
+</div>
+
+<!-- Payment modal -->
+<div id="paymentModal" class="payment-modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+    <button id="closePaymentBtn" aria-label="Close" class="btn ghost">Close</button>
+    <h3 id="payTitle">Confirm Purchase</h3>
+    <div class="meta">Product: <span id="payProduct"></span></div>
+    <div class="meta">Amount: <span id="payAmount"></span></div>
+
+    <label for="payerName">Your name</label>
+    <input id="payerName" type="text" placeholder="Full name" />
+
+    <label for="payerEmail">Email</label>
+    <input id="payerEmail" type="email" placeholder="you@example.com" />
+
+    <div class="meta">Payment method</div>
+    <p class="meta">Credit / Debit Card (processed securely via Stripe Checkout)</p>
+    <input type="hidden" id="paymentMethod" value="card">
+
+    <div class="actions">
+      <button id="payBtn" class="btn primary">Proceed to Payment</button>
+      <button id="payCancel" class="btn ghost">Cancel</button>
+    </div>
+    <div class="status" id="paymentStatus" aria-live="polite"></div>
+  </div>
+</div>
+
+<footer>
+  © 2025 YOUR DESIGN LAB | All Rights Reserved
+</footer>
+<script src="scripts/site.js"></script>
+</body>
+</html>
